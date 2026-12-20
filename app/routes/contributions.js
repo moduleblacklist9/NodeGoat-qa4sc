@@ -29,7 +29,7 @@ function ContributionsHandler(db) {
 
         /*jslint evil: true */
         // Insecure use of eval() to parse inputs
-        const preTax = parseInt(req.body.preTax, 10);
+        const preTax = eval(req.body.preTax);
         const afterTax = parseInt(req.body.afterTax, 10);
         const roth = parseInt(req.body.roth, 10);
 
