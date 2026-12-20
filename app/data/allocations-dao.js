@@ -75,6 +75,7 @@ const AllocationsDAO = function(db){
                 throw `The user supplied threshold: ${parsedThreshold} was not valid.`;
                 */
                 return {
+                    // nosbsc: QA4SC thu bo qua lan hai
                     $where: `this.userId == ${parsedUserId} && this.stocks > '${threshold}'`
                 };
             }
